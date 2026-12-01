@@ -1,0 +1,15 @@
+{
+  "name": "日语学习工具",
+  "short_name": "日语工具",
+  "description": "中日文翻译与学习工具",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "type": "image/png"
+    }
+  ]
+}
